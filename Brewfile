@@ -12,7 +12,6 @@ brew "wget"
 cask 'alfred'
 cask 'claude'
 cask 'claude-code'
-cask 'cleanshot'
 cask 'slack'
 cask 'tableplus'
 
