@@ -1,0 +1,28 @@
+# Shortcuts
+alias copyssh="pbcopy < $HOME/.ssh/id_ed25519.pub"
+alias reloadshell="omz reload"
+alias reloaddns="dscacheutil -flushcache && sudo killall -HUP mDNSResponder"
+alias ll="ls -AhlFG"
+alias screenshotkeys="$DOTFILES/bin/disable-macos-screenshot-hotkeys"
+
+# Directories
+alias dotfiles="cd $DOTFILES"
+
+alias h=history
+alias la='ls -la'
+
+alias gb='git checkout -b'
+alias gc='git commit -m'
+alias gd='git diff -w'
+alias gl="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+alias gs='git status'
+alias unco='git reset --soft HEAD~1'
+
+alias nah="git reset --hard && git clean -df"
+
+alias a='php artisan'
+alias c='composer'
+alias cu='composer update'
+alias ci='composer install'
+alias cr='composer require'
+alias cda='composer dumpautoload'

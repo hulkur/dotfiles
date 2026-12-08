@@ -1,27 +1,26 @@
+# Dotfiles Brewfile
+# Install with: brew bundle --file=~/.dotfiles/Brewfile
+
 # Binaries
 brew 'git'
+brew 'gh'
+brew "jq"
 brew 'mas' # Mac App Store manager
+brew "wget"
 
 # Apps
-cask '1password'
-cask '1password-cli'
-cask 'amp-app'
-cask 'chatgpt'
+cask 'alfred'
 cask 'claude'
+cask 'claude-code'
 cask 'cleanshot'
-cask 'codex'
-cask 'codex-app'
-cask 'figma'
-cask 'loom'
-cask 'pastebot'
-cask 'reflex-app'
 cask 'slack'
 cask 'tableplus'
-cask 'telegram-desktop'
-cask 'tunnelbear'
-cask 'tuple'
+
+# QuickLook plugins
+cask "qlcolorcode"
+cask "qlmarkdown"
+cask "quicklook-json"
+cask "qlprettypatch"
+cask "quicklook-csv"
 
 # Mac App Store
-mas 'HomeWizard Energy', id: 1492427207
-mas 'MyWoosh', id: 1498889644
-mas 'Speedtest', id: 1153157709

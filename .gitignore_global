@@ -35,10 +35,25 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
-.idea/
 .vscode
 .vagrant/
 
 # AI #
 ######################
 .claude/settings.local.json
+
+# everything else #
+###################
+*~
+*crt
+*key
+.env
+.idea
+.phpstorm.meta.php
+_ide_helper.php
+php_errors.log
+node_modules
+npm-debug.log
+yarn-error.log
+.phpunit-watcher-cache.php
+.phpunit.result.cache

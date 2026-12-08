@@ -3,7 +3,14 @@
 [push]
 	default = simple
 	autoSetupRemote = true
+[alias]
+    b = branch -v
+    ci = commit
+    co = checkout
+    going = diff -w --staged
+    st = status
 [core]
+    editor = nano
 	excludesfile = ~/.dotfiles/.gitignore_global
 [commit]
 	gpgsign = true
@@ -15,7 +22,5 @@
 	ff = only
 [init]
 	defaultBranch = main
-[gpg "ssh"]
-	program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 [include]
 	path = ~/.gitconfig.local
